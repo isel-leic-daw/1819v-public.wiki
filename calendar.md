@@ -8,7 +8,7 @@
   * delivery - 20 May 2019.
 * Phase 3
   * requirements - 20 May 2019.
-  * delivery - 18 May 2019.
+  * delivery - 8 June 2019.
 
 ## Weekly plan ##
 
