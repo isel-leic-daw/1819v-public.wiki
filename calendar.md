@@ -1,8 +1,8 @@
 ## Important dates ##
 
 * Phase 1
-  * requirements - 4 March 2019. 
-  * delivery - 1 April 2019.
+  * requirements - 11 March 2019. 
+  * delivery - 8 April 2019.
 * Phase 2 
   * requirements - 29 April 2019.
   * delivery - 20 May 2019.
