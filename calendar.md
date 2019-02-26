@@ -14,7 +14,7 @@
 
 * W1 - 18/2
   * Course introduction.
-  * Introduction to Web APIs.
+  * [Introduction to Web APIs](Web-APIs).
   * The architecture of the Web.
   * The HTTP protocol: messages
     * Client-server messaging pattern.
@@ -28,6 +28,7 @@
   * The HTTP protocol:
     * Request messages and request methods.
     * Method properties - safe methods and idempotent methods.
+    * [HTTP method selection](HTTP-method-selection)
   
 * W3 - 4/3
   * Phase 1 requirements.
