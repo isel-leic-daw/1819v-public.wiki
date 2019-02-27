@@ -24,7 +24,6 @@
   
 * W2 - 25/2
 
-  * No classes Wednesday night.
   * The HTTP protocol:
     * Request messages and request methods.
     * Method properties - safe methods and idempotent methods.
