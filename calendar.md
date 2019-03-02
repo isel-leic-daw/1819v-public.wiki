@@ -30,7 +30,6 @@
     * [HTTP method selection](HTTP-method-selection)
   
 * W3 - 4/3
-  * Phase 1 requirements.
   * Handling failure in the HTTP protocol.
     * Response status selection.
     * Formats for failure representation.
@@ -38,6 +37,7 @@
   * Content-negotiation in the HTTP protocol.
 
 * W4 - 11/3
+  * Phase 1 requirements.
   * TBD
 
 * W5 - 18/3
@@ -78,4 +78,3 @@
 * W15 - 3/6
   * TBD
   * Phase 3 delivery.
-
