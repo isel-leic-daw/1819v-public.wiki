@@ -1,4 +1,4 @@
-# Student group definition #
+# Student group definition for LI61D #
 
 * Student groups should have three elements, except for approved cases.
 * Use the following format per line
