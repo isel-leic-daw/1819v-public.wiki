@@ -17,4 +17,4 @@
 * S1819V-LI61D-G09: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G10: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G11: available, edit with the student numbers and GitHub accounts
-* S1819V-LI61D-G12: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61D-G12: 43854 sanaconte, 43870 salves12, 42850 ivansocket
