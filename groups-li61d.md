@@ -2,7 +2,7 @@
 
 * Student groups should have three elements, except for approved cases.
 * Use the following format per line
-  * 1819V-LI61D-Gxx: <student-number> <github-user> <student-number> <github-user> <student-number> <github-user>
+  * 1819V-LI61D-Gxx: `{student-number} {github-user} {student-number} {github-user} {student-number} {github-user}`
 
 ## Groups
 
