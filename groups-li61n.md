@@ -7,7 +7,7 @@
 ## Groups
 
 * S1819V-LI61N-G01: 39318 briceno39318
-* S1819V-LI61N-G02: 41455 MattDelgado96, 41540 Lisuzu75
+* S1819V-LI61N-G02: 41455 MattDelgado96 41540 Lisuzu75
 * S1819V-LI61N-G03: 27226 phiberoptikpt
 * S1819V-LI61N-G04: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G05: available, edit with the student numbers and GitHub accounts
