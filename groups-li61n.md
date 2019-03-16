@@ -8,7 +8,7 @@
 
 * S1819V-LI61N-G01: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G02: available, edit with the student numbers and GitHub accounts
-* S1819V-LI61N-G03: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61N-G03: 27226 phiberoptikpt
 * S1819V-LI61N-G04: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G05: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G06: 43549 cbartolomeu, 43562 chriptus13, 43853 marcomartins1998
