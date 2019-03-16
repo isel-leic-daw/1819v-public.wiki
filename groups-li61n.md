@@ -9,7 +9,7 @@
 * S1819V-LI61N-G01: 39318 briceno39318
 * S1819V-LI61N-G02: 41455 MattDelgado96 41540 Lisuzu75
 * S1819V-LI61N-G03: 27226 phiberoptikpt
-* S1819V-LI61N-G04: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61N-G04: 41427 Pedro41427 41418 Raidline
 * S1819V-LI61N-G05: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G06: 43549 cbartolomeu, 43562 chriptus13, 43853 marcomartins1998
 * S1819V-LI61N-G07: 40569 ISEL-A40569, 37832 AndreMauro, 39329 parreirinha
