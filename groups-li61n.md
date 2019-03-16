@@ -15,6 +15,6 @@
 * S1819V-LI61N-G07: 40569 ISEL-A40569, 37832 AndreMauro, 39329 parreirinha
 * S1819V-LI61N-G08: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G09: available, edit with the student numbers and GitHub accounts
-* S1819V-LI61N-G10: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61N-G10: 45639 kxp, 46608 florins13, 38851 rcardoso145
 * S1819V-LI61N-G11: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G12: available, edit with the student numbers and GitHub accounts
