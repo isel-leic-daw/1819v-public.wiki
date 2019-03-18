@@ -19,3 +19,4 @@
 * S1819V-LI61D-G11: 42123 JoaoPedroCordeiro, 42178 TelmoAntunes, 42223 ricardojvelez
 * S1819V-LI61D-G12: 43854 sanaconte, 43870 salves12, 42850 ivansocket
 * S1819V-LI61D-G18: 41514 rppmartins, 40617 diogoViana95, 41556 LikaV1996
+* S1819V-LI61D-G20: 42934 BOLT04, 42153 Farinha9, 42155 SergiuCzm
