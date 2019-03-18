@@ -8,7 +8,7 @@
 
 * S1819V-LI61D-G01: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G02: available, edit with the student numbers and GitHub accounts
-* S1819V-LI61D-G03: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61D-G03: 42119 olhofalcao, 42141 fezadas, 42160 InesMG
 * S1819V-LI61D-G04: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G05: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G06: available, edit with the student numbers and GitHub accounts
