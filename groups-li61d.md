@@ -9,7 +9,7 @@
 * S1819V-LI61D-G01: 42901 A42901, 46684 padamban
 * S1819V-LI61D-G02: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G03: 42119 olhofalcao, 42141 fezadas, 42160 InesMG
-* S1819V-LI61D-G04: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61D-G04: 42188 RafaelBatalha, 42190 alexandreruivo, 42210 filipeoalexandre
 * S1819V-LI61D-G05: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G06: 43521 TiagoSeca, 43613 marcos992, 43535 tiagoappereira
 * S1819V-LI61D-G07: 43576 mdbravo 43568 Rafampinto 43605 francisconmd
