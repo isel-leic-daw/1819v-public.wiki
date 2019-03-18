@@ -14,7 +14,7 @@
 * S1819V-LI61D-G06: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G07: 43576 mdbravo 43568 Rafampinto 43605 francisconmd
 * S1819V-LI61D-G08: 41566 PTTANK, 42225 isel42225, 43526 josefdcunha
-* S1819V-LI61D-G09: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61D-G09: 43539 joao-francisco, 43536 theliso
 * S1819V-LI61D-G10: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G11: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61D-G12: 43854 sanaconte, 43870 salves12, 42850 ivansocket
