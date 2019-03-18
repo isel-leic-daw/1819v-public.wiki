@@ -15,7 +15,7 @@
 * S1819V-LI61D-G07: 43576 mdbravo 43568 Rafampinto 43605 francisconmd
 * S1819V-LI61D-G08: 41566 PTTANK, 42225 isel42225, 43526 josefdcunha
 * S1819V-LI61D-G09: 43539 joao-francisco, 43536 theliso
-* S1819V-LI61D-G10: 42123 JoaoPedroCordeiro, 42178 TelmoAntunes, 42223 ricardojvelez
-* S1819V-LI61D-G11: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61D-G10: 42167 JoaoFranciscoPereira, 42209 JoaoPauloMartins001, 42402 tsss97
+* S1819V-LI61D-G11: 42123 JoaoPedroCordeiro, 42178 TelmoAntunes, 42223 ricardojvelez
 * S1819V-LI61D-G12: 43854 sanaconte, 43870 salves12, 42850 ivansocket
 * S1819V-LI61D-G18: 41514 rppmartins, 40617 diogoViana95, 41556 LikaV1996
