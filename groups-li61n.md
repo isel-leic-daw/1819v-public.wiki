@@ -16,5 +16,5 @@
 * S1819V-LI61N-G08: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G09: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G10: 45639 kxp, 46608 florins13, 38851 rcardoso145
-* S1819V-LI61N-G11: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61N-G11: 41394 jonatsh, 41475 angeloLiborio
 * S1819V-LI61N-G12: 40677 JoseRicardoMoreira, 40688 Rubben
