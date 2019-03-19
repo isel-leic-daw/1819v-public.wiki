@@ -18,7 +18,7 @@
 * S1819V-LI61D-G10: 42167 JoaoFranciscoPereira, 42209 JoaoPauloMartins001, 42402 tsss97
 * S1819V-LI61D-G11: 42123 JoaoPedroCordeiro, 42178 TelmoAntunes, 42223 ricardojvelez
 * S1819V-LI61D-G12: 43854 sanaconte, 43870 salves12, 42850 ivansocket
-* S1819V-LI61D-G15: 41421 arturherbert 40543 {github-user} {student-number} {github-user}
+* S1819V-LI61D-G15: 41421 arturherbert 40543 gdamiao
 * S1819V-LI61D-G18: 41514 rppmartins, 40617 diogoViana95, 41556 LikaV1996
 * S1819V-LI61D-G19: 42140 MarcoAndre1996 , 42166 PedroAndrad, BernaCosta
 * S1819V-LI61D-G20: 42934 BOLT04, 42153 Farinha9, 42155 SergiuCzm
