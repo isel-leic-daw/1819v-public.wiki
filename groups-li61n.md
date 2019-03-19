@@ -13,7 +13,7 @@
 * S1819V-LI61N-G05: 42193 davidalexsoares 43609 valentimc 44020 SamuelSampaio98
 * S1819V-LI61N-G06: 43549 cbartolomeu, 43562 chriptus13, 43853 marcomartins1998
 * S1819V-LI61N-G07: 40569 ISEL-A40569, 37832 AndreMauro, 39329 parreirinha
-* S1819V-LI61N-G08: available, edit with the student numbers and GitHub accounts
+* S1819V-LI61N-G08: 42121 pina14
 * S1819V-LI61N-G09: available, edit with the student numbers and GitHub accounts
 * S1819V-LI61N-G10: 45639 kxp, 46608 florins13, 38851 rcardoso145
 * S1819V-LI61N-G11: 41394 jonatsh, 41475 angeloLiborio
