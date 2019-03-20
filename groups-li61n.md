@@ -18,3 +18,4 @@
 * S1819V-LI61N-G10: 45639 kxp, 46608 florins13, 38851 rcardoso145
 * S1819V-LI61N-G11: 41394 jonatsh, 41475 angeloLiborio
 * S1819V-LI61N-G12: 40677 JoseRicardoMoreira, 40688 Rubben
+* S1819V-LI61N-G13: 35438 brunofins, 39304 smccms, 35392 jprisel
