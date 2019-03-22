@@ -11,11 +11,12 @@
 * S1819V-LI61N-G03: 27226 phiberoptikpt
 * S1819V-LI61N-G04: 41427 Pedro41427 41418 Raidline
 * S1819V-LI61N-G05: 42193 davidalexsoares 43609 valentimc 44020 SamuelSampaio98
-* S1819V-LI61N-G06: 43549 cbartolomeu, 43562 chriptus13, 43853 marcomartins1998
-* S1819V-LI61N-G07: 40569 ISEL-A40569, 37832 AndreMauro, 39329 parreirinha
+* S1819V-LI61N-G06: 43549 cbartolomeu, 43562 chriptus13 43853 marcomartins1998
+* S1819V-LI61N-G07: 40569 ISEL-A40569 37832 AndreMauro 39329 parreirinha
 * S1819V-LI61N-G08: 42121 pina14
 * S1819V-LI61N-G09: 39642 gitAlexandre
-* S1819V-LI61N-G10: 45639 kxp, 46608 florins13, 38851 rcardoso145
-* S1819V-LI61N-G11: 41394 jonatsh, 41475 angeloLiborio
+* S1819V-LI61N-G10: 45639 kxp 46608 florins13 38851 rcardoso145
+* S1819V-LI61N-G11: 41394 jonatsh 41475 angeloLiborio
 * S1819V-LI61N-G12: 40677 JoseRicardoMoreira, 40688 Rubben
-* S1819V-LI61N-G13: 35438 brunofins, 39304 smccms, 35392 jprisel
+* S1819V-LI61N-G13: 35438 brunofins 39304 smccms 35392 jprisel
+* S1819V-LI61N-G14: 29973 ? 43529 ? 43589 ?
