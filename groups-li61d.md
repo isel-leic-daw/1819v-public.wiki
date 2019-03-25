@@ -12,7 +12,7 @@
 * S1819V-LI61D-G04: 42188 RafaelBatalha, 42190 alexandreruivo, 42210 filipeoalexandre
 * S1819V-LI61D-G05: 43503 BraiinDust, 43542 SlammK, 43565 a43565
 * S1819V-LI61D-G06: 43521 TiagoSeca, 43613 marcos992, 43535 tiagoappereira
-* S1819V-LI61D-G07: 43576 mdbravo 43568 Rafampinto 43605 francisconmd
+* S1819V-LI61D-G07: 43576 mdbravo 43568 rafampinto 43605 francisconmd
 * S1819V-LI61D-G08: 41566 PTTANK, 42225 isel42225, 43526 josefdcunha
 * S1819V-LI61D-G09: 43539 joao-francisco, 43536 theliso
 * S1819V-LI61D-G10: 42167 JoaoFranciscoPereira, 42209 JoaoPauloMartins001, 42402 tsss97
