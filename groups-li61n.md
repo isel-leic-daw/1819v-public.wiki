@@ -20,3 +20,4 @@
 * S1819V-LI61N-G12: 40677 JoseRicardoMoreira, 40688 Rubben
 * S1819V-LI61N-G13: 35438 brunofins 39304 smccms 35392 jprisel
 * S1819V-LI61N-G14: 29973 hmcaetano 43529 RicardoSantos97 43579 danisss9
+* S1819V-LI61N-G15: 44445 p-solomin
