@@ -7,6 +7,8 @@ The third and last phase of the DAW project has two main goals:
 * Add proper proper user authentication and API access control using OpenID Connect and the MITREid Connect Server.
 * Deploy the HTTP API and browser-based applications, developed in the first two phases, in the Google Cloud Platform.
 
+This third phase is **optional**. Students may opt to use the time to improve the first and second phases.
+
 ## Requirements
 
 * Add user authentication and API access control using the OpenID Connect protocol and the MITREid Connect Server. For the client side use the [oidc-client](https://www.npmjs.com/package/oidc-client) library.  
