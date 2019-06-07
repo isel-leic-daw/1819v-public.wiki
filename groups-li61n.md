@@ -12,7 +12,7 @@
 * S1819V-LI61N-G03: 27226 phiberoptikpt
 * S1819V-LI61N-G04: 41427 Pedro41427 41418 Raidline [gcp]
 * S1819V-LI61N-G05: 42193 davidalexsoares 43609 valentimc 44020 SamuelSampaio98 [gcp]
-* S1819V-LI61N-G06: 43549 cbartolomeu 43562 chriptus13 43853 marcomartins1998
+* S1819V-LI61N-G06: 43549 cbartolomeu 43562 chriptus13 43853 marcomartins1998 [gcp]
 * S1819V-LI61N-G07: 40569 ISEL-A40569 37832 AndreMauro 39329 parreirinha
 * S1819V-LI61N-G08: 42121 pina14
 * S1819V-LI61N-G09: 39642 gitAlexandre 43107 isel43107
