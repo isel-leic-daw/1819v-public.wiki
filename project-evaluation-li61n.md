@@ -3,7 +3,7 @@ Please fill an available slot with the number for the students and group.
 
 ## Wednesday, July 17
 
-* 17:00-18:00 - available, fill with student and group numbers
+* 17:00-18:00 - 43549, 43562, 43853 - G06
 * 18:00-19:00 - available, fill with student and group numbers
 * 19:00-20:00 - available, fill with student and group numbers
 * 20:00-21:00 - available, fill with student and group numbers
