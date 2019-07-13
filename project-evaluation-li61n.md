@@ -7,7 +7,7 @@ Please fill an available slot with the number for the students and group.
 * 18:00-19:00 - available, fill with student and group numbers
 * 19:00-20:00 - available, fill with student and group numbers
 * 20:00-21:00 - available, fill with student and group numbers
-* 21:00-22:00 - available, fill with student and group numbers
+* 21:00-22:00 - 40569, 37832 - G07
 
 ## Thursday, July 18
 
@@ -16,6 +16,6 @@ Please fill an available slot with the number for the students and group.
 * 17:00-18:00 - available, fill with student and group numbers
 * 18:00-19:00 - available, fill with student and group numbers
 * 19:00-20:00 - available, fill with student and group numbers
-* 20:00-21:00 -  40569, 37832 - G07
+* 20:00-21:00 - available, fill with student and group numbers 
 * 21:00-22:00 - available, fill with student and group numbers
 * 22:00-23:00 - available, fill with student and group numbers
