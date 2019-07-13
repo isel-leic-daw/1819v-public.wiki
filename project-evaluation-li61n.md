@@ -1,4 +1,4 @@
-Calendar for the final project evaluations.
+Calendar for the final project evaluations, LI61N class (teached by Pedro Félix).
 Please fill an available slot with the number for the students and group.
 
 ## Wednesday, July 17
