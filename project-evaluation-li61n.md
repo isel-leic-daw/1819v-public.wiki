@@ -12,7 +12,7 @@ Please fill an available slot with the number for the students and group.
 ## Thursday, July 18
 
 * 15:00-16:00 - available, fill with student and group numbers
-* 16:00-17:00 - available, fill with student and group numbers
+* 16:00-17:00 - 42193, 43609, 44020 - G05
 * 17:00-18:00 - available, fill with student and group numbers
 * 18:00-19:00 - available, fill with student and group numbers
 * 19:00-20:00 - available, fill with student and group numbers
