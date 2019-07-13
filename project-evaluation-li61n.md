@@ -1,3 +1,6 @@
+Calendar for the final project evaluations.
+Please fill an available slot with the number for the students and group.
+
 ## Wednesday, July 17
 
 * 17:00-18:00 - available, fill with student and group numbers
