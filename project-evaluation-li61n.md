@@ -15,7 +15,7 @@ Please fill an available slot with the number for the students and group.
 * 16:00-17:00 - 42193, 43609, 44020 - G05
 * 17:00-18:00 - available, fill with student and group numbers
 * 18:00-19:00 - available, fill with student and group numbers
-* 19:00-20:00 - available, fill with student and group numbers
+* 19:00-20:00 - 42121 - G08
 * 20:00-21:00 - available, fill with student and group numbers 
 * 21:00-22:00 - available, fill with student and group numbers
 * 22:00-23:00 - available, fill with student and group numbers
