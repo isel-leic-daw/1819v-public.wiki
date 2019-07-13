@@ -13,3 +13,5 @@
 [Groups - LI61D](groups-li61d)
 
 [Groups - LI61N](groups-li61n)
+
+[Project Evaluation calendar ("discussões") - LI61N](project-evaluation-li61n)
