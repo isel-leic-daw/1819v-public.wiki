@@ -6,7 +6,7 @@ Please fill an available slot with the number for the students and group.
 * 17:00-18:00 - 43549, 43562, 43853 - G06
 * 18:00-19:00 - available, fill with student and group numbers
 * 19:00-20:00 - available, fill with student and group numbers
-* 20:00-21:00 - available, fill with student and group numbers
+* 20:00-21:00 - 41427, 41418 - G04 
 * 21:00-22:00 - 40569, 37832 - G07
 
 ## Thursday, July 18
@@ -18,4 +18,4 @@ Please fill an available slot with the number for the students and group.
 * 19:00-20:00 - 42121 - G08
 * 20:00-21:00 - 41455, 41540 - G02
 * 21:00-22:00 - available, fill with student and group numbers
-* 22:00-23:00 - 41427, 41418 - G04
+* 22:00-23:00 - available, fill with student and group numbers
