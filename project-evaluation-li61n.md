@@ -18,4 +18,3 @@ Please fill an available slot with the number for the students and group.
 * 19:00-20:00 - 42121 - G08
 * 20:00-21:00 - 41455, 41540 - G02
 * 21:00-22:00 - available, fill with student and group numbers
-* 22:00-23:00 - available, fill with student and group numbers
