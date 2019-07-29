@@ -16,7 +16,7 @@ Please fill an available slot with the number for the students and group.
 
 ## Tuesday, July 30
 * 17:00-18:00 - 44445 - G15
-* 18:00-19:00 - available, fill with student and group numbers
+* 18:00-19:00 - 39304 - G13
 * 19:00-20:00 - available, fill with student and group numbers
 * 20:00-21:00 - available, fill with student and group numbers
 * 21:00-22:00 - G14 - 43579
