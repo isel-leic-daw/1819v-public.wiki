@@ -16,4 +16,4 @@ If required, the HTTP API can be improved.
 
 ## Delivery
 
-* The release 2 must be delivered until May 20 (start of week 13), via the creation of a 0.2.0 tag on the GitHub repository.
+* The release 2 must be delivered until May 25 (start of week 13), via the creation of a 0.2.0 tag on the GitHub repository.
